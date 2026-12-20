@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: #f6f3ed;
+    color: #0e1117;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+/* Luxury brushed gold edge on the left spine of the business card */
+.card-gold-spine {
+  background: linear-gradient(
+    180deg,
+    #e5c982 0%,
+    #c9a45c 28%,
+    #ab853c 62%,
+    #d7b66e 100%
+  );
+}
+
+/* Subtle metallic sheen inside the dark obsidian card face */
+.card-obsidian-surface {
+  background: radial-gradient(
+      115% 95% at 15% 12%,
+      rgba(38, 44, 58, 0.42) 0%,
+      rgba(14, 17, 23, 0) 58%
+    ),
+    #0e1117;
+}
